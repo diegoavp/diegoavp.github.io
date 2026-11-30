@@ -28,3 +28,11 @@ nav ul {
   padding: 0;
   list-style: none;
 }
+
+.headshot {
+  display: block;
+  width: 90%;
+  margin-inline: auto;
+  aspect-ratio: 3 / 2;
+  object-fit: cover;
+}
