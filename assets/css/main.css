@@ -17,6 +17,23 @@ time {
   color: var(--color-muted);
 }
 
+a {
+  color: inherit;
+}
+
+a:hover {
+  text-decoration-thickness: 2px;
+}
+
+header a {
+  text-decoration: none;
+}
+
+header a:hover,
+header a[aria-current="page"] {
+  text-decoration: underline;
+}
+
 img {
   max-width: 100%;
   height: auto;
