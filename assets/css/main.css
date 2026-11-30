@@ -123,6 +123,10 @@ nav ul {
   margin-block: 0.75rem;
 }
 
+.posts a {
+  justify-self: start;
+}
+
 .posts time {
   font-variant-numeric: tabular-nums;
 }
