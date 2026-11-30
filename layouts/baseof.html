@@ -25,6 +25,11 @@
     {{ end }}
   {{ end }}
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  {{ with resources.Get "js/menu.js" }}
+    {{ with . | minify | fingerprint }}
+      <script src="{{ .RelPermalink }}" defer></script>
+    {{ end }}
+  {{ end }}
   {{ with site.GetPage "/writing" }}
     {{ with .OutputFormats.Get "rss" }}
       <link rel="alternate" type="application/rss+xml" href="{{ .RelPermalink }}" title="{{ site.Title }}">
@@ -37,7 +42,11 @@
       <img src="/logo.svg" alt="" width="1016" height="618">
       {{ site.Title }}
     </a>
-    <nav>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="{{ T "menu" }}">
+      <svg class="icon-open" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+      <svg class="icon-close" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg>
+    </button>
+    <nav id="site-nav">
       <ul>
         {{ range site.Menus.main }}
           <li><a href="{{ .URL }}"{{ if $.IsMenuCurrent "main" . }} aria-current="page"{{ end }}>{{ T .Identifier }}</a></li>
