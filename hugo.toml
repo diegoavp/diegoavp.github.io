@@ -18,3 +18,6 @@ weight = 20
 name = 'Contact'
 pageRef = '/contact'
 weight = 30
+
+[params]
+tagline = 'Dimelo Diegitooo'

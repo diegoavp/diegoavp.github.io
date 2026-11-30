@@ -28,5 +28,12 @@
   <main>
     {{ block "main" . }}{{ end }}
   </main>
+  <footer>
+    <p>{{ site.Title }}</p>
+    {{ with site.Params.tagline }}<p>{{ . }}</p>{{ end }}
+    {{ with site.GetPage "/writing" }}
+      {{ with .OutputFormats.Get "rss" }}<a href="{{ .RelPermalink }}">RSS</a>{{ end }}
+    {{ end }}
+  </footer>
 </body>
 </html>
