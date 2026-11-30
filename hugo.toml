@@ -1,3 +1,5 @@
 baseURL = 'https://diegovictoria.com/'
 locale = 'en-us'
 title = 'Diego Victoria'
+# No tags/categories pages (not needed yet). Remove to turn them back on.
+disableKinds = ['taxonomy', 'term']
