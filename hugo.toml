@@ -5,17 +5,17 @@ title = 'Diego Victoria'
 disableKinds = ['taxonomy', 'term']
 
 [[menus.main]]
-name = 'Writing'
+identifier = 'writing'
 pageRef = '/writing'
 weight = 10
 
 [[menus.main]]
-name = 'Resume'
+identifier = 'resume'
 pageRef = '/resume'
 weight = 20
 
 [[menus.main]]
-name = 'Contact'
+identifier = 'contact'
 pageRef = '/contact'
 weight = 30
 

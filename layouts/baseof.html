@@ -20,7 +20,7 @@
     <nav>
       <ul>
         {{ range site.Menus.main }}
-          <li><a href="{{ .URL }}"{{ if $.IsMenuCurrent "main" . }} aria-current="page"{{ end }}>{{ .Name }}</a></li>
+          <li><a href="{{ .URL }}"{{ if $.IsMenuCurrent "main" . }} aria-current="page"{{ end }}>{{ T .Identifier }}</a></li>
         {{ end }}
       </ul>
     </nav>
@@ -32,7 +32,7 @@
     <p>{{ site.Title }}</p>
     {{ with site.Params.tagline }}<p>{{ . }}</p>{{ end }}
     {{ with site.GetPage "/writing" }}
-      {{ with .OutputFormats.Get "rss" }}<a href="{{ .RelPermalink }}">RSS</a>{{ end }}
+      {{ with .OutputFormats.Get "rss" }}<a href="{{ .RelPermalink }}">{{ T "rss" }}</a>{{ end }}
     {{ end }}
   </footer>
 </body>
