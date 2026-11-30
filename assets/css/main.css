@@ -1,0 +1,30 @@
+body {
+  max-width: 40rem;
+  margin: 0 auto;
+  padding: 1rem;
+  line-height: 1.5;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+header > a {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5em;
+}
+
+header img {
+  width: auto;
+  height: 1.5em;
+}
+
+nav ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  padding: 0;
+  list-style: none;
+}
