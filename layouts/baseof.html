@@ -1,6 +1,15 @@
 <!doctype html>
 <html lang="{{ site.Language.Locale }}">
 <head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ if .IsHome }}{{ site.Title }}{{ else }}{{ .Title }} · {{ site.Title }}{{ end }}</title>
+  {{ with resources.Get "css/main.css" }}
+    {{ with . | minify | fingerprint }}
+      <link rel="stylesheet" href="{{ .RelPermalink }}">
+    {{ end }}
+  {{ end }}
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 </head>
 <body>
   <main>
