@@ -7,7 +7,7 @@
 }
 
 body {
-  max-width: 65ch;
+  max-width: 55ch;
   margin: 0 auto;
   padding: 1rem;
   font-family: var(--font-body);
