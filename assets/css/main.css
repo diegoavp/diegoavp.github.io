@@ -24,8 +24,18 @@ h3 {
   font-weight: normal;
 }
 
+h1 {
+  font-size: clamp(2.25rem, 1.75rem + 2vw, 3rem);
+  text-align: center;
+}
+
 time {
   color: var(--color-muted);
+}
+
+article > time {
+  display: block;
+  text-align: center;
 }
 
 a {
