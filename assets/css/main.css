@@ -1,8 +1,20 @@
+:root {
+  --color-background: #f9f9f9;
+  --color-text: #111111;
+  --color-muted: #636363;
+}
+
 body {
   max-width: 65ch;
   margin: 0 auto;
   padding: 1rem;
   line-height: 1.5;
+  background: var(--color-background);
+  color: var(--color-text);
+}
+
+time {
+  color: var(--color-muted);
 }
 
 img {
