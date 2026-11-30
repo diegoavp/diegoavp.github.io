@@ -91,6 +91,22 @@ nav ul {
   list-style: none;
 }
 
+.posts {
+  padding: 0;
+  list-style: none;
+}
+
+.posts li {
+  display: grid;
+  grid-template-columns: 7em 1fr;
+  gap: 1rem;
+  margin-block: 0.75rem;
+}
+
+.posts time {
+  font-variant-numeric: tabular-nums;
+}
+
 .headshot {
   display: block;
   width: 90%;
