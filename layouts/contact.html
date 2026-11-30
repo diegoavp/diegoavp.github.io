@@ -1,0 +1,12 @@
+{{ define "main" }}
+  <h1>{{ .Title }}</h1>
+  {{ .Content }}
+  <ul>
+    {{ with site.Params.email }}
+      <li><a href="mailto:{{ . }}">{{ . }}</a></li>
+    {{ end }}
+    {{ range site.Params.social }}
+      <li><a href="{{ .url }}">{{ .name }}</a></li>
+    {{ end }}
+  </ul>
+{{ end }}
