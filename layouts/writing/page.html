@@ -1,4 +1,6 @@
 {{ define "main" }}
+  {{ if not .Title }}{{ errorf "Post %s has no title" .File.Path }}{{ end }}
+  {{ if .Date.IsZero }}{{ errorf "Post %s has no date" .File.Path }}{{ end }}
   <article>
     <h1>{{ .Title }}</h1>
     <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date | time.Format ":date_long" }}</time>
