@@ -12,6 +12,19 @@
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 </head>
 <body>
+  <header>
+    <a href="/">
+      <img src="/logo.svg" alt="" width="1016" height="618">
+      {{ site.Title }}
+    </a>
+    <nav>
+      <ul>
+        {{ range site.Menus.main }}
+          <li><a href="{{ .URL }}"{{ if $.IsMenuCurrent "main" . }} aria-current="page"{{ end }}>{{ .Name }}</a></li>
+        {{ end }}
+      </ul>
+    </nav>
+  </header>
   <main>
     {{ block "main" . }}{{ end }}
   </main>

@@ -3,3 +3,18 @@ locale = 'en-us'
 title = 'Diego Victoria'
 # No tags/categories pages (not needed yet). Remove to turn them back on.
 disableKinds = ['taxonomy', 'term']
+
+[[menus.main]]
+name = 'Writing'
+pageRef = '/writing'
+weight = 10
+
+[[menus.main]]
+name = 'Resume'
+pageRef = '/resume'
+weight = 20
+
+[[menus.main]]
+name = 'Contact'
+pageRef = '/contact'
+weight = 30
