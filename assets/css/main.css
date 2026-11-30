@@ -2,6 +2,7 @@
   --color-background: #f9f9f9;
   --color-text: #111111;
   --color-muted: #636363;
+  --color-line: #dddddd;
   --font-body: system-ui, sans-serif;
   --font-heading: 'Iowan Old Style', 'Palatino Linotype', 'URW Palladio L', P052, serif;
 }
@@ -105,6 +106,31 @@ nav ul {
 
 .posts time {
   font-variant-numeric: tabular-nums;
+}
+
+footer {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.25rem 0.5rem;
+  margin-top: 4rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--color-line);
+  font-size: 0.875rem;
+  color: var(--color-muted);
+}
+
+footer p {
+  margin: 0;
+}
+
+footer p + p::before {
+  content: "·";
+  margin-right: 0.5rem;
+}
+
+footer a {
+  margin-left: auto;
 }
 
 .headshot {
