@@ -4,6 +4,10 @@ title = 'Diego Victoria'
 # No tags/categories pages (not needed yet). Remove to turn them back on.
 disableKinds = ['taxonomy', 'term']
 
+# Only the Writing section has an RSS feed.
+[outputs]
+home = ['html']
+
 [[menus.main]]
 identifier = 'writing'
 pageRef = '/writing'
