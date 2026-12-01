@@ -235,6 +235,14 @@ footer a {
   margin-left: auto;
 }
 
+.download {
+  text-align: center;
+}
+
+.download + h2 {
+  margin-top: 1.5rem;
+}
+
 .headshot {
   display: block;
   width: 90%;
