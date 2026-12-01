@@ -231,7 +231,7 @@ footer p + p::before {
   margin-right: 0.5rem;
 }
 
-footer a {
+footer .rss {
   display: inline-flex;
   align-self: center;
   margin-left: auto;
