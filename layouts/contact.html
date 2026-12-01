@@ -1,12 +1,15 @@
 {{ define "main" }}
   <h1>{{ .Title }}</h1>
   {{ .Content }}
-  <ul>
+  <ul class="contact">
     {{ with site.Params.email }}
-      <li><a href="mailto:{{ . }}">{{ . }}</a></li>
+      <li><a href="mailto:{{ . }}">{{ partial "icon.html" "mail" }}{{ . }}</a></li>
+    {{ end }}
+    {{ with site.Params.phone }}
+      <li><a href="tel:{{ replaceRE `[^+0-9]` "" . }}">{{ partial "icon.html" "phone" }}{{ . }}</a></li>
     {{ end }}
     {{ range site.Params.social }}
-      <li><a href="{{ .url }}">{{ .name }}</a></li>
+      <li><a href="{{ .url }}">{{ partial "icon.html" .icon }}{{ .name }}</a></li>
     {{ end }}
   </ul>
 {{ end }}

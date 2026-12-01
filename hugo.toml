@@ -33,6 +33,18 @@ tagline = 'Dimelo Diegitooo'
 email = 'diego.a.victoria.p@gmail.com'
 phone = '+1 (407) 533-1667'
 
+# Each link on the Contact page. `icon` is a file name in assets/icons/.
 [[params.social]]
 name = 'LinkedIn'
 url = 'https://www.linkedin.com/in/diegovictoriap/'
+icon = 'linkedin'
+
+[[params.social]]
+name = 'Facebook'
+url = 'https://www.facebook.com/diegovictoria22'
+icon = 'facebook'
+
+[[params.social]]
+name = 'Instagram'
+url = 'https://www.instagram.com/diegovictoria22/'
+icon = 'instagram'

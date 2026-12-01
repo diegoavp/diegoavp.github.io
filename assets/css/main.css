@@ -237,7 +237,8 @@ footer .rss {
   margin-left: auto;
 }
 
-footer svg {
+.icon {
+  flex-shrink: 0;
   width: 1.25rem;
   height: 1.25rem;
   fill: none;
@@ -257,6 +258,21 @@ footer svg {
 
 .resume h2 {
   text-align: center;
+}
+
+.contact {
+  padding: 0;
+  list-style: none;
+}
+
+.contact li {
+  margin-block: 0.75rem;
+}
+
+.contact a {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.75rem;
 }
 
 .headshot {
