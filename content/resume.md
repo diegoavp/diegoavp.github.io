@@ -46,3 +46,7 @@ IB examinations, taken May 2021. Higher Level: Economics, Computer Science, Film
 ## Skills
 
 Politics, Legislative Testimony, Legal Administration, Congressional, Constituent Services, Event Management, Research Skills, Public Speaking, Community Engagement, Residential Services, Conflict Resolution, Crisis Management, Team Collaboration, Program Development, Student Housing
+
+## Languages
+
+English (native), Spanish (native)
