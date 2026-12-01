@@ -9,6 +9,11 @@ disableKinds = ['taxonomy', 'term']
 home = ['html']
 
 [[menus.main]]
+identifier = 'home'
+pageRef = '/'
+weight = 5
+
+[[menus.main]]
 identifier = 'writing'
 pageRef = '/writing'
 weight = 10
