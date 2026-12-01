@@ -1,0 +1,50 @@
+baseURL = 'https://diegovictoria.com/'
+locale = 'en-us'
+title = 'Diego Victoria'
+# No tags/categories pages (not needed yet). Remove to turn them back on.
+disableKinds = ['taxonomy', 'term']
+
+# Only the Writing section has an RSS feed.
+[outputs]
+home = ['html']
+
+[[menus.main]]
+identifier = 'home'
+pageRef = '/'
+weight = 5
+
+[[menus.main]]
+identifier = 'writing'
+pageRef = '/writing'
+weight = 10
+
+[[menus.main]]
+identifier = 'resume'
+pageRef = '/resume'
+weight = 20
+
+[[menus.main]]
+identifier = 'contact'
+pageRef = '/contact'
+weight = 30
+
+[params]
+tagline = 'Dimelo Diegitooo'
+email = 'diego.a.victoria.p@gmail.com'
+phone = '+1 (407) 533-1667'
+
+# Each link on the Contact page. `icon` is a file name in assets/icons/.
+[[params.social]]
+name = 'LinkedIn'
+url = 'https://www.linkedin.com/in/diegovictoriap/'
+icon = 'linkedin'
+
+[[params.social]]
+name = 'Facebook'
+url = 'https://www.facebook.com/diegovictoria22'
+icon = 'facebook'
+
+[[params.social]]
+name = 'Instagram'
+url = 'https://www.instagram.com/diegovictoria22/'
+icon = 'instagram'

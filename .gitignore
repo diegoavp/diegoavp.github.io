@@ -1,0 +1,9 @@
+### Hugo ###
+# Build output and cache (GitHub Actions builds the site fresh)
+/public/
+/resources/_gen/
+/.hugo_build.lock
+
+### macOS ###
+# Finder metadata
+.DS_Store

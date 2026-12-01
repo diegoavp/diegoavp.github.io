@@ -1,0 +1,287 @@
+:root {
+  --color-background: #f9f9f9;
+  --color-text: #111111;
+  --color-muted: #636363;
+  --color-line: #dddddd;
+  --font-body: system-ui, sans-serif;
+  --font-heading: 'Iowan Old Style', 'Palatino Linotype', 'URW Palladio L', P052, serif;
+}
+
+body {
+  max-width: 55ch;
+  margin: 0 auto;
+  padding: 1rem;
+  font-family: var(--font-body);
+  font-size: 1.0625rem;
+  line-height: 1.5;
+  background: var(--color-background);
+  color: var(--color-text);
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--font-heading);
+  font-weight: normal;
+  line-height: 1.2;
+}
+
+h1 {
+  font-size: clamp(2.25rem, 1.75rem + 2vw, 3rem);
+  text-align: center;
+}
+
+h2 {
+  font-size: 1.75rem;
+  margin-top: 3rem;
+  margin-bottom: 0.75rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--color-line);
+}
+
+h3 {
+  font-size: 1.25rem;
+  margin-top: 2rem;
+  margin-bottom: 0.25rem;
+}
+
+h3 + p {
+  margin-top: 0;
+}
+
+time {
+  color: var(--color-muted);
+}
+
+article > time {
+  display: block;
+  text-align: center;
+}
+
+a {
+  color: inherit;
+}
+
+a:hover {
+  text-decoration-thickness: 2px;
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-text);
+  outline-offset: 3px;
+  border-radius: 2px;
+}
+
+header a {
+  text-decoration: none;
+}
+
+header a:hover,
+header a[aria-current="page"] {
+  text-decoration: underline;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem 1.5rem;
+  margin-bottom: 2.5rem;
+}
+
+header > a {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5em;
+  font-size: 1.125rem;
+  font-weight: 600;
+}
+
+header img {
+  width: auto;
+  height: 1.5em;
+}
+
+nav ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.menu-toggle {
+  display: none;
+  align-items: center;
+  justify-content: center;
+  width: 2.75rem;
+  height: 2.75rem;
+  margin-right: -0.625rem;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: inherit;
+  cursor: pointer;
+}
+
+.menu-toggle svg {
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
+  stroke-linecap: round;
+}
+
+.menu-toggle[aria-expanded="true"] .icon-open,
+.menu-toggle[aria-expanded="false"] .icon-close {
+  display: none;
+}
+
+@media (max-width: 30rem) {
+  .menu-open {
+    overflow: hidden;
+  }
+
+  .menu-open header {
+    position: sticky;
+    top: 1rem;
+    z-index: 1;
+  }
+
+  .has-menu header > a,
+  .has-menu .menu-toggle {
+    position: relative;
+    z-index: 2;
+  }
+
+  .has-menu .menu-toggle {
+    display: inline-flex;
+  }
+
+  .has-menu nav {
+    display: none;
+  }
+
+  .has-menu .menu-toggle[aria-expanded="true"] + nav {
+    display: block;
+    position: absolute;
+    top: -1rem;
+    right: -1rem;
+    left: -1rem;
+    height: 100vh;
+    height: 100dvh;
+    z-index: 1;
+    padding: 5rem 1rem 1rem;
+    background: color-mix(in srgb, var(--color-background) 85%, transparent);
+    -webkit-backdrop-filter: blur(6px);
+    backdrop-filter: blur(6px);
+  }
+
+  .has-menu nav ul {
+    flex-direction: column;
+    gap: 1.25rem;
+    font-size: 1.5rem;
+  }
+}
+
+.posts {
+  padding: 0;
+  list-style: none;
+}
+
+.posts li {
+  display: grid;
+  grid-template-columns: 7em 1fr;
+  gap: 1rem;
+  margin-block: 0.75rem;
+}
+
+.posts a {
+  justify-self: start;
+}
+
+.posts time {
+  font-variant-numeric: tabular-nums;
+}
+
+footer {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.25rem 0.5rem;
+  margin-top: 4rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--color-line);
+  font-size: 0.875rem;
+  color: var(--color-muted);
+}
+
+footer p {
+  margin: 0;
+}
+
+footer p + p::before {
+  content: "·";
+  margin-right: 0.5rem;
+}
+
+footer .rss {
+  display: inline-flex;
+  align-self: center;
+  margin-left: auto;
+}
+
+.icon {
+  flex-shrink: 0;
+  width: 1.25rem;
+  height: 1.25rem;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.download {
+  text-align: center;
+}
+
+.resume > h2:first-child {
+  margin-top: 1.5rem;
+}
+
+.resume h2 {
+  text-align: center;
+}
+
+.contact {
+  padding: 0;
+  list-style: none;
+}
+
+.contact li {
+  margin-block: 0.75rem;
+}
+
+.contact a {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.headshot {
+  display: block;
+  width: 90%;
+  margin-inline: auto;
+  aspect-ratio: 3 / 2;
+  object-fit: cover;
+  /* Which part of the photo stays in the frame: centered, 20% from the top. */
+  object-position: 50% 20%;
+  border-radius: 0.5rem;
+}

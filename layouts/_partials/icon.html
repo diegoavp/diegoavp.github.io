@@ -1,0 +1,6 @@
+{{- /* Inlines assets/icons/NAME.svg so it takes the text color. */ -}}
+{{- with resources.Get (printf "icons/%s.svg" .) -}}
+  {{- replace .Content "<svg " `<svg class="icon" aria-hidden="true" ` | safeHTML -}}
+{{- else -}}
+  {{- errorf "Missing icon %q: add it to assets/icons/" . -}}
+{{- end -}}
