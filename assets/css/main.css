@@ -251,8 +251,12 @@ footer svg {
   text-align: center;
 }
 
-.download + h2 {
+.resume > h2:first-child {
   margin-top: 1.5rem;
+}
+
+.resume h2 {
+  text-align: center;
 }
 
 .headshot {
