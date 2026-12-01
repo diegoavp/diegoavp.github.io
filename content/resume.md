@@ -22,7 +22,7 @@ Office of Florida State Representative Johanna López (District 43) · Tallahass
   3. **SB 572 (2026)**, Ethics for Public Officers and Employees: expanding ethics rules to include foster-family relationships.
   4. **HB 809 (2026)**, Temporary Certificates for Practice in Areas of Critical Need: preserving healthcare access in former areas of critical need.
   5. **HB 559 (2026)**, Animal Welfare: strengthening Florida's animal-cruelty laws.
-- Managed Representative López's legislative agenda: researching policy issues, drafting legislation, policy briefs, and talking points, tracking bills through the legislative process to advise on key proposals, and prepare the Representative for hearings and floor debates.
+- Managed Representative López's legislative agenda: researching policy issues, drafting legislation, policy briefs, and talking points, tracking bills through the legislative process to advise on key proposals, and preparing the Representative for hearings and floor debates.
 - Coordinated meetings and stakeholder engagement with state agencies, local constituents, advocacy organizations, and community leaders.
 - Led "Puerto Rico Day in Tallahassee" at the Florida Capitol (2025 & 2026), convening 150+ community leaders, organizations, students, and state legislators to celebrate Puerto Rican culture and create opportunities for education, advocacy, and collaboration.
 - Managed three internship cohorts totaling 50+ undergraduate and high school students, overseeing their work and professional development.
