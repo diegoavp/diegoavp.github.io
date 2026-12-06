@@ -1,0 +1,7 @@
+{{ define "main" }}
+  <h1>{{ .Title }}</h1>
+  <p class="download"><a href="/resume.pdf" download>{{ T "downloadPDF" }}</a></p>
+  <div class="resume">
+    {{ .Content }}
+  </div>
+{{ end }}

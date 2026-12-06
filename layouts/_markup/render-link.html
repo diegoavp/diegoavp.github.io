@@ -1,0 +1,16 @@
+{{- $u := urls.Parse .Destination -}}
+{{- $href := .Destination -}}
+{{- if and (not $u.IsAbs) $u.Path -}}
+  {{- $abs := $u.Path -}}
+  {{- if not (hasPrefix $abs "/") }}{{ $abs = path.Join .PageInner.RelPermalink $abs }}{{ end -}}
+  {{- with or (.PageInner.GetPage $u.Path) (site.GetPage $abs) -}}
+    {{- $href = .RelPermalink -}}
+    {{- with $u.Fragment }}{{ $href = printf "%s#%s" $href . }}{{ end -}}
+  {{- else -}}
+    {{- if not (fileExists (path.Join "static" $abs)) -}}
+      {{- errorf "Broken link %q in %s" .Destination .Page.File.Path -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+<a href="{{ $href }}"{{ with .Title }} title="{{ . }}"{{ end }}>{{ .Text }}</a>
+{{- /**/ -}}

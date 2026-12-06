@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="{{ site.Language.Locale }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ if .IsHome }}{{ site.Title }}{{ else }}{{ .Title }} · {{ site.Title }}{{ end }}</title>
+  {{ with .Params.summary }}<meta name="description" content="{{ . }}">{{ end }}
+  {{ $description := or .Params.summary (.Summary | plainify | truncate 160) site.Params.tagline }}
+  <meta property="og:site_name" content="{{ site.Title }}">
+  <meta property="og:title" content="{{ if .IsHome }}{{ site.Title }}{{ else }}{{ .Title }}{{ end }}">
+  <meta property="og:description" content="{{ $description }}">
+  <meta property="og:type" content="{{ if and .IsPage (eq .Section "writing") }}article{{ else }}website{{ end }}">
+  <meta property="og:url" content="{{ .Permalink }}">
+  {{ with resources.Get "images/headshot.jpg" }}
+    {{ with .Process "fill 1200x630 jpg" }}
+      <meta property="og:image" content="{{ .Permalink }}">
+      <meta property="og:image:width" content="{{ .Width }}">
+      <meta property="og:image:height" content="{{ .Height }}">
+    {{ end }}
+  {{ end }}
+  <meta name="twitter:card" content="summary_large_image">
+  {{ with resources.Get "css/main.css" }}
+    {{ with . | minify | fingerprint }}
+      <link rel="stylesheet" href="{{ .RelPermalink }}">
+    {{ end }}
+  {{ end }}
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  {{ with resources.Get "js/menu.js" }}
+    {{ with . | minify | fingerprint }}
+      <script src="{{ .RelPermalink }}" defer></script>
+    {{ end }}
+  {{ end }}
+  {{ with site.GetPage "/writing" }}
+    {{ with .OutputFormats.Get "rss" }}
+      <link rel="alternate" type="application/rss+xml" href="{{ .RelPermalink }}" title="{{ site.Title }}">
+    {{ end }}
+  {{ end }}
+</head>
+<body>
+  <header>
+    <a href="/">
+      <img src="/logo.svg" alt="" width="1016" height="618">
+      {{ site.Title }}
+    </a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="{{ T "menu" }}">
+      <svg class="icon-open" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+      <svg class="icon-close" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg>
+    </button>
+    <nav id="site-nav">
+      <ul>
+        {{ range site.Menus.main }}
+          <li><a href="{{ .URL }}"{{ if $.IsMenuCurrent "main" . }} aria-current="page"{{ end }}>{{ T .Identifier }}</a></li>
+        {{ end }}
+      </ul>
+    </nav>
+  </header>
+  <main>
+    {{ block "main" . }}{{ end }}
+  </main>
+  <footer>
+    {{ with site.Params.email }}<p><a href="mailto:{{ . }}">{{ . }}</a></p>{{ end }}
+    {{ with site.Params.phone }}<p><a href="tel:{{ replaceRE `[^+0-9]` "" . }}">{{ . }}</a></p>{{ end }}
+    {{ with site.GetPage "/writing" }}
+      {{ with .OutputFormats.Get "rss" }}
+        <a class="rss" href="{{ .RelPermalink }}" aria-label="{{ T "rss" }}" title="{{ T "rss" }}">
+          {{ partial "icon.html" "rss" }}
+        </a>
+      {{ end }}
+    {{ end }}
+  </footer>
+</body>
+</html>
