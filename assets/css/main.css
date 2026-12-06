@@ -281,7 +281,7 @@ footer .rss {
   margin-inline: auto;
   aspect-ratio: 3 / 2;
   object-fit: cover;
-  /* Which part of the photo stays in the frame: centered, 20% from the top. */
-  object-position: 50% 20%;
+  /* Which part of the photo stays in the frame: centered, 25% from the top. */
+  object-position: 50% 35%;
   border-radius: 0.5rem;
 }

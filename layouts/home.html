@@ -1,7 +1,7 @@
 {{ define "main" }}
   <h1>{{ site.Title }}</h1>
   {{ with resources.Get "images/headshot.jpg" }}
-    {{ with .Process "resize 1200x webp" }}
+    {{ with .Process "resize 1200x webp q90" }}
       <img class="headshot" src="{{ .RelPermalink }}" width="{{ .Width }}" height="{{ .Height }}" alt="{{ $.Params.headshot_alt }}">
     {{ end }}
   {{ end }}
